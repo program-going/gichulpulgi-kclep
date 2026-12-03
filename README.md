@@ -44,11 +44,11 @@ KcLep 이 관리자 권한으로 실행되므로, 이 프로그램을 실행할 
 
 실제 시험에서는 KcLep 을 직접 실행하고, 종목 선택과 회사코드 입력으로 로그인해야 합니다.
 
-KcLep 직접 실행과 로그인 방법도 따로 연습하세요.
+KcLep 직접 실행과 로그인 방법도 따로 연습합니다.
 
 ## 문의
 
-사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-kclep/issues) 에 글로 남겨 주세요.
+사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-kclep/issues) 에 글로 남깁니다.
 
 글을 남기려면 GitHub 로그인이 필요합니다.
 
